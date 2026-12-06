@@ -1,3 +1,26 @@
+## [0.13.13](https://github.com/zeshuaro/semantic-release-pub/compare/v0.13.12...v0.13.13) (2026-12-06)
+
+### Bug Fixes
+
+* **node:** update node.js to v24.23.0 ([#1178](https://github.com/zeshuaro/semantic-release-pub/issues/1178)) ([9de32e1](https://github.com/zeshuaro/semantic-release-pub/commit/9de32e1bb054554d961a39cd13ba5f631b730d90))
+
+### Miscellaneous Chores
+
+* **deps:** lock file maintenance ([#1169](https://github.com/zeshuaro/semantic-release-pub/issues/1169)) ([3be84b3](https://github.com/zeshuaro/semantic-release-pub/commit/3be84b306acc9ac26c685395090b187908e3d173))
+* **deps:** lock file maintenance ([#1174](https://github.com/zeshuaro/semantic-release-pub/issues/1174)) ([a85d8f0](https://github.com/zeshuaro/semantic-release-pub/commit/a85d8f0714c564e990a4ceb2c733ddceda45fa1e))
+* **deps:** lock file maintenance ([#1177](https://github.com/zeshuaro/semantic-release-pub/issues/1177)) ([b464e4a](https://github.com/zeshuaro/semantic-release-pub/commit/b464e4a56657fd13f70b6dae16781924f1b940a9))
+* **deps:** update dependency @biomejs/biome to v2.6.8 ([#1171](https://github.com/zeshuaro/semantic-release-pub/issues/1171)) ([06272af](https://github.com/zeshuaro/semantic-release-pub/commit/06272af8e538c7dafb30a5f4f1f76caedabc5233))
+* **deps:** update dependency @biomejs/biome to v2.6.9 ([#1176](https://github.com/zeshuaro/semantic-release-pub/issues/1176)) ([50b03d7](https://github.com/zeshuaro/semantic-release-pub/commit/50b03d79da922f9082683465e509fbba730461ae))
+* **deps:** update dependency @tsconfig/node24 to v24.0.6 ([#1166](https://github.com/zeshuaro/semantic-release-pub/issues/1166)) ([67da9c0](https://github.com/zeshuaro/semantic-release-pub/commit/67da9c087618f17fdb75b04f0153b3e2a735e2f8))
+* **deps:** update dependency @tsconfig/recommended to ^1.0.14 ([#1167](https://github.com/zeshuaro/semantic-release-pub/issues/1167)) ([fe1a0ee](https://github.com/zeshuaro/semantic-release-pub/commit/fe1a0ee6d5d55398734d88da8760291ea587f404))
+* **deps:** update dependency @tsconfig/strictest to ^2.0.9 ([#1168](https://github.com/zeshuaro/semantic-release-pub/issues/1168)) ([7dab8cb](https://github.com/zeshuaro/semantic-release-pub/commit/7dab8cb6f6c04ecced3c958e5c78f604286c4916))
+
+### Continuous Integration
+
+* **deps:** update zeshuaro/github-actions-workflows digest to 399f2be ([#1173](https://github.com/zeshuaro/semantic-release-pub/issues/1173)) ([dc606c0](https://github.com/zeshuaro/semantic-release-pub/commit/dc606c0a05e9496b47cab95336a4f23c487d4b01))
+* **deps:** update zeshuaro/github-actions-workflows digest to 6e1bdce ([#1175](https://github.com/zeshuaro/semantic-release-pub/issues/1175)) ([fc88546](https://github.com/zeshuaro/semantic-release-pub/commit/fc8854627a645ab6a0e1b0d2c64381eb23677dbf))
+* **deps:** update zeshuaro/github-actions-workflows digest to f2541a1 ([#1179](https://github.com/zeshuaro/semantic-release-pub/issues/1179)) ([f41df81](https://github.com/zeshuaro/semantic-release-pub/commit/f41df81e2a795f7624b6c341b51639fb6ba24601))
+
 ## [0.13.12](https://github.com/zeshuaro/semantic-release-pub/compare/v0.13.11...v0.13.12) (2026-11-15)
 
 ### Bug Fixes
